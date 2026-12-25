@@ -6,9 +6,13 @@ One HTML file, no build step. The page has a preview banner, a noindex, nofollow
 
 **Signature feature:** a "What to bring" checklist built from the visitor's situations, in English or Spanish. Any item can be marked "Doesn't apply", which takes it out of the count, the message and the printout, and it can be put back. Check marks are saved only in that browser, the list prints cleanly, and an editable appointment message opens in the visitor's own email. It asks for no numbers, income or documents.
 
+## Why it looks this way (reworked December 25, 2026)
+Their site feels established and big-city: a Manhattan skyline at night, navy and gold, and a 5.0 Google rating. The first version of this page lost that. This one keeps the skyline, colors, rating and credentials on the first screens, puts services next and the checklist after them, and makes every button lead somewhere useful in both languages.
+
 ## Real facts used
+- Google rating: 5.0 from 52 reviews, read on Google December 25, 2026. It will go out of date.
 - Services, from their services, tax, business and document pages
-- The hero line about individuals and small businesses, taxes, ITIN applications and bookkeeping comes from their home and services pages
+- The first-screen line about individuals, families and small businesses comes from their home and services pages
 - English and Spanish: their site has a live Spanish version (/es) and lists bilingual assistance
 - Office and remote service, year-round support, clients in all 50 states
 - Team names, roles, and bios for Sharon Gutierrez and Marilyn Blanco. Credentials are stated as they appear in those bios and were not checked independently.
@@ -40,4 +44,4 @@ Each item has the number of its source. In Spanish the links go to the matching 
 - Experience is given as "over 25 years" and "30+ years combined". Client counts and years for the firm were left out.
 
 ## Photos
-The office photo and team portraits are from their site. The office photo had a white fade, which was reduced. Portraits were cropped and made black and white. The skylines, the Unisphere picture and the illustrations were left out: several of their files are named "ChatGPT Image". No IRS, QuickBooks or ADP logos are used.
+The office photo and team portraits are from their site. The office photo had a white fade, which was reduced. Portraits were cropped and made black and white. The skylines, the Unisphere picture and the illustrations were left out: several of their files are named "ChatGPT Image". No IRS, QuickBooks or ADP logos are used. The Manhattan photo is a real one by Zoshua Colah, free under the Unsplash License: https://unsplash.com/photos/a-view-of-a-city-at-night-from-across-the-water-bphGCrM_I98

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>T&amp;H Tax Solutions Inc. | Taxes, ITIN and bookkeeping in Jackson Heights</title>
-<meta name="description" content="Tax preparation, ITIN applications, bookkeeping, payroll and certified documents in Jackson Heights, Queens. Make your own list of what to bring, in English or Spanish.">
+<meta name="description" content="Tax and accounting services in New York: tax preparation, ITIN applications, bookkeeping and payroll, in English and Spanish, from Jackson Heights, Queens.">
 <meta name="theme-color" content="#102A43">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap">
@@ -35,14 +35,22 @@ header{background:var(--mid);color:#fff}
 .lang button[aria-pressed=true]{background:var(--brass-l);color:var(--mid)}
 header :focus-visible{outline-color:#fff}
 
-.hero{display:grid;grid-template-columns:minmax(0,1fr) 40vw;align-items:stretch}
-.hero-t{padding:clamp(48px,7vw,104px) 60px clamp(48px,6vw,84px) max(24px,calc((100vw - 1200px)/2))}
-h1{font-size:clamp(2.7rem,5.1vw,4.7rem);line-height:1.03;letter-spacing:-.028em}
-.lead{font-size:1.25rem;line-height:1.5;margin:26px 0 30px;max-width:40ch}
-.facts{margin:44px 0 0;border-top:1px solid var(--mid)}
-.facts div{display:grid;grid-template-columns:130px 1fr;padding:11px 0;border-bottom:1px solid var(--rule)}
-.facts dt{font-weight:600}.facts dd{margin:0}
-.hero>img{width:100%;height:100%;object-fit:cover;object-position:50% 70%;max-height:780px}
+.hero{position:relative;background:var(--mid);color:#fff;overflow:hidden}
+.sky{position:absolute;right:0;top:0;width:74%;height:100%;object-fit:cover;object-position:38% 60%;-webkit-mask-image:linear-gradient(90deg,transparent 6%,#000 52%),linear-gradient(transparent,#000 26%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 6%,#000 52%),linear-gradient(transparent,#000 26%);mask-composite:intersect}
+.hero-t{position:relative;padding:clamp(40px,4.2vw,72px) 0 clamp(40px,4.2vw,72px)}
+.hero-t>*{max-width:560px}.hero-t h1{max-width:660px}.hero-t .lead{max-width:470px}
+h1{font-size:clamp(2.5rem,4.7vw,4.3rem);line-height:1.04;letter-spacing:-.028em}.hero h1{color:#fff}
+.lead{font-size:1.25rem;line-height:1.5;margin:20px 0 14px;color:#e8eef3}
+.btn.gold{background:var(--brass-l);border-color:var(--brass-l);color:var(--mid)}.btn.gold:hover{background:#efcb84}
+.btn.ghost{background:rgba(16,42,67,.72);border-color:#fff}.btn.ghost:hover{background:#1d4468}
+.hero :focus-visible{outline-color:#fff}
+.rate{margin:0 0 20px;font-size:1.1rem}.rate a{display:inline-flex;align-items:baseline;gap:10px;min-height:44px}.rate strong{font:600 2rem/1 "IBM Plex Serif",serif;color:var(--brass-l)}
+.rate i{font-style:normal;flex:none;white-space:nowrap;color:var(--brass-l);letter-spacing:.08em}.creds{background:#fff}
+.creds .wrap{display:grid;grid-template-columns:1fr 1.25fr 1.1fr;gap:44px;align-items:center;padding:30px 0}
+.creds h2{font-size:1.6rem;line-height:1.2}
+.who{display:grid;grid-template-columns:92px 1fr;gap:18px;align-items:center;text-decoration:none;line-height:1.42}.who img{width:92px;height:92px;object-fit:cover;background:var(--blue)}
+.who b{display:block;font:500 1.25rem/1.3 "IBM Plex Serif",serif;color:var(--mid)}.who:hover b{text-decoration:underline}
+.offp{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 72%;margin:0 0 26px}
 
 .ch{display:grid;grid-template-columns:var(--mar) minmax(0,1fr);border-top:1px solid var(--mid)}
 .ch>.no{font:400 74px/1 "IBM Plex Serif",serif;color:var(--brass);padding-top:52px}
@@ -87,9 +95,9 @@ textarea{field-sizing:content;min-height:290px;max-height:620px;resize:vertical;
 .redo.show{display:flex}.redo button{min-height:44px;background:none;border:0;font:600 16px "IBM Plex Sans",sans-serif;text-decoration:underline;color:var(--mid);cursor:pointer}
 .said{min-height:1.5em;font-weight:600;margin:10px 0 0}
 
-.svc{border-top:1px solid var(--mid);margin:32px 0 0}
-.svc div{display:grid;grid-template-columns:330px 1fr;gap:44px;padding:18px 0;border-bottom:1px solid var(--rule)}
-.svc dt{font:500 1.35rem/1.25 "IBM Plex Serif",serif;color:var(--mid)}.svc dd{margin:0;max-width:60ch}
+.svc{display:grid;grid-template-columns:1fr 1fr 1fr;gap:44px;margin-top:32px}
+.svc h3{border-top:5px solid var(--brass);padding:16px 0 12px;font-size:1.45rem}.svc dl{margin:0}
+.svc dl div{padding:13px 0;border-top:1px solid var(--rule)}.svc dt{font-weight:600;color:var(--mid)}.svc dd{margin:3px 0 0;font-size:16px;line-height:1.48}
 
 .ppl{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:36px}
 .ppl img{filter:contrast(1.05);background:var(--blue)}
@@ -105,14 +113,15 @@ address{font-style:normal}
 .links{list-style:none;margin:10px 0 0;padding:0;border-top:1px solid var(--mid)}.links a{display:block;padding:13px 0;border-bottom:1px solid var(--rule)}
 footer{background:var(--mid);color:#dfe7ee;padding:34px 0 40px}.legal{font-size:15px;max-width:92ch;margin:0}
 .dock{display:none}.po{display:none}
-@media(max-width:1060px){:root{--mar:84px}.ch>.no{font-size:52px}.ch>.bd{padding-left:32px}.tool,.ask{grid-template-columns:1fr}.svc div{grid-template-columns:230px 1fr;gap:24px}.top{flex-wrap:wrap;row-gap:0}.brand,.lang{margin-top:14px}.top nav{order:3;width:100%;margin:6px -12px 4px}}
+@media(max-width:1060px){.creds .wrap{grid-template-columns:1fr 1fr}.creds h2{grid-column:1/-1}:root{--mar:84px}.ch>.no{font-size:52px}.ch>.bd{padding-left:32px}.tool,.ask{grid-template-columns:1fr}.svc{gap:26px}.top{flex-wrap:wrap;row-gap:0}.brand,.lang{margin-top:14px}.top nav{order:3;width:100%;margin:6px -12px 4px}}
 @media(max-width:760px){
  .wrap{width:calc(100% - 36px)}.top{min-height:70px;gap:12px}.brand{display:block;gap:0}.brand b{font-size:26px;display:block}.brand span{font-size:14px;line-height:1.3;display:block}
- .hero{grid-template-columns:1fr}.hero-t{padding:36px 18px 30px}.hero>img{height:300px;object-position:50% 78%}
- .lead{margin:18px 0 22px;font-size:1.15rem}.facts{margin-top:30px}.facts div{grid-template-columns:104px 1fr}
+ .sky{position:static;width:100%;height:190px;object-position:40% 66%;-webkit-mask-image:linear-gradient(transparent,#000 18%,#000 66%,transparent);mask-image:linear-gradient(transparent,#000 18%,#000 66%,transparent)}.hero-t{padding:6px 0 30px}.hero h1{font-size:2.35rem}
+ .lead{margin:14px 0 8px;font-size:1.12rem}.rate{margin:0 0 14px}
+ .creds .wrap{grid-template-columns:1fr;gap:20px;padding:28px 0}
  .ch{display:block}.ch>.no{padding:34px 0 0;font-size:46px}.ch>.bd{border-left:0;padding:10px 0 54px}
  .tool,.ask{gap:30px}.sheet{padding:22px 18px 24px;margin-inline:-6px}
- .svc div{grid-template-columns:1fr;gap:5px}.ppl,.also,.where{grid-template-columns:1fr;gap:34px}.also{gap:20px}
+ .svc{grid-template-columns:1fr;gap:30px}.ppl,.also,.where{grid-template-columns:1fr;gap:34px}.also{gap:20px}
  .lead2 img{max-width:210px}
  .redo{flex-direction:column;align-items:flex-start;gap:0;padding:10px 14px 4px}.redo button{padding:0;text-align:left}
  .dock{display:grid;grid-template-columns:1fr 1fr 2fr;position:fixed;inset:auto 0 0 0;z-index:40;background:var(--mid);padding-bottom:env(safe-area-inset-bottom);border-top:1px solid var(--brass)}
@@ -123,11 +132,12 @@ footer{background:var(--mid);color:#dfe7ee;padding:34px 0 40px}.legal{font-size:
  .dock a:last-child{background:var(--brass-l);color:var(--mid);border:0}
  body{padding-bottom:calc(61px + env(safe-area-inset-bottom))}
 }
+@media(max-width:360px){.rate a{flex-wrap:wrap;gap:0 10px}.brand b{font-size:22px}.brand span{font-size:12px}.lang button{padding:0 9px;font-size:15px}.top nav a{padding:11px 5px;font-size:15px;white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{
  @page{margin:16mm}
  body{background:#fff;padding:0;font-size:11.5pt;color:#000}
- .notice,header,.hero,.no,.pick,.intro,.bd>h2,.sheet .row,.warn,.ask,.dock,.ch:not(#bring),footer,.src,.na,li.skip{display:none!important}
+ .notice,header,.hero,.creds,.no,.pick,.intro,.bd>h2,.sheet .row,.warn,.ask,.dock,.ch:not(#bring),footer,.src,.na,li.skip{display:none!important}
  .wrap{width:100%}.ch,.tool{display:block;border:0}.ch>.bd{border:0;padding:0}.sheet{border:0;box-shadow:none;padding:0;margin:0}
  .grp li{break-inside:avoid}.grp h4{break-after:avoid}.grp label{padding:5pt 0}.grp sup{display:none}
  input[type=checkbox]{border:1.2pt solid #000;width:13pt;height:13pt;print-color-adjust:exact;-webkit-print-color-adjust:exact}
@@ -140,26 +150,48 @@ footer{background:var(--mid);color:#dfe7ee;padding:34px 0 40px}.legal{font-size:
 <div class="notice"><span data-es="Vista previa de concepto por Dmitriy, no es el sitio oficial de T&amp;H Tax Solutions Inc. Su sitio actual:">Concept preview by Dmitriy, not the official site of T&amp;H Tax Solutions Inc. Their current site:</span> <a href="https://www.thtaxsolutions.com/" rel="nofollow">thtaxsolutions.com</a></div>
 <header><div class="wrap top">
  <a class="brand" href="#top" aria-label="T&amp;H Tax Solutions"><b>T&amp;H</b><span>Tax Solutions</span></a>
- <nav aria-label="Main"><a href="#bring" data-es="Qué traer">What to bring</a><a href="#services" data-es="Servicios">Services</a><a href="#people" data-es="Equipo">People</a><a href="#office" data-es="Contacto">Contact</a></nav>
+ <nav aria-label="Main"><a href="#services" data-es="Servicios">Services</a><a href="#bring" data-es="Qué traer">What to bring</a><a href="#people" data-es="Equipo">People</a><a href="#office" data-es="Contacto">Contact</a></nav>
  <div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="es" lang="es" aria-pressed="false">Español</button></div>
 </div></header>
 <main>
 <section class="hero">
- <div class="hero-t">
-  <h1 data-es="Sepa qué traer antes de su cita de impuestos.">Know what to bring before your tax appointment.</h1>
-  <p class="lead" data-es="Ayudamos a personas y pequeños negocios con impuestos, solicitudes de ITIN y contabilidad, en Jackson Heights y a distancia. Empiece por marcar lo que se aplica a su año y prepare su lista de qué traer.">We help individuals and small businesses with taxes, ITIN applications and bookkeeping, in Jackson Heights and remotely. Start by checking what applies to your year and get your own list of what to bring.</p>
-  <div class="row"><a class="btn" href="#bring" data-es="Hacer mi lista">Make my list</a><a class="btn line" href="tel:+17185070111">718-507-0111</a><a class="tl" href="#ask" data-es="Pedir una cita">Ask for an appointment</a></div>
-  <dl class="facts">
-   <div><dt data-es="Oficina">Office</dt><dd>9305 37th Avenue, Suite 1C, Jackson Heights</dd></div>
-   <div><dt data-es="Idiomas">Languages</dt><dd data-es="Inglés y español">English and Spanish</dd></div>
-   <div><dt data-es="Atención">Support</dt><dd data-es="Todo el año, no solo en temporada de impuestos">All year, not just tax season</dd></div>
-  </dl>
+ <picture><source media="(max-width:760px)" srcset="assets/skyline-m.jpg"><img class="sky" src="assets/skyline.jpg" width="2000" height="998" fetchpriority="high" alt="Lower Manhattan at dusk, seen from the harbor, with office windows lit" data-esalt="El bajo Manhattan al anochecer, visto desde el puerto, con las ventanas de las oficinas encendidas"></picture>
+ <div class="wrap hero-t">
+  <h1 data-es="Impuestos y contabilidad en Nueva York.">Tax and accounting services in New York.</h1>
+  <p class="lead" data-es="Declaraciones de impuestos, solicitudes de ITIN, contabilidad y nómina para familias y pequeños negocios. En español e inglés, en Jackson Heights y a distancia en los 50 estados.">Tax returns, ITIN applications, bookkeeping and payroll for families and small businesses. In English and Spanish, in Jackson Heights and remotely in all 50 states.</p>
+  <p class="rate"><a href="https://www.google.com/maps/search/?api=1&amp;query=T%26H+Tax+Solutions+9305+37th+Avenue+Jackson+Heights+NY"><strong>5.0</strong><i aria-hidden="true">★★★★★</i> <span data-es="en Google, 52 reseñas">on Google, 52 reviews</span></a></p>
+  <div class="row"><a class="btn gold" href="#ask" data-es="Pedir una cita">Ask for an appointment</a><a class="btn ghost" href="tel:+17185070111">718-507-0111</a></div>
  </div>
- <img src="assets/office.jpg" width="753" height="1004" alt="An office with glass-walled rooms, filing cabinets, a white chair and a large potted plant" data-esalt="Una oficina con salas de vidrio, archivadores, una silla blanca y una planta grande">
 </section>
+<section class="creds" aria-labelledby="h-c"><div class="wrap">
+ <h2 id="h-c" data-es="Una madre y una hija a cargo de sus impuestos">A mother and daughter who handle your taxes</h2>
+ <a class="who" href="#people"><img src="assets/sharon.jpg" width="440" height="440" alt=""><span><b>Sharon Gutierrez</b><span data-es="Fundadora. Más de 25 años en contabilidad e impuestos. Agente Tramitador Certificado (CAA) para solicitudes de ITIN.">Founder. Over 25 years in accounting and tax. Certified Acceptance Agent for ITIN applications.</span></span></a>
+ <a class="who" href="#people"><img src="assets/marilyn.jpg" width="440" height="440" alt=""><span><b>Marilyn Blanco</b><span data-es="Socia. Agente Registrada (EA), con título en contabilidad.">Partner. Enrolled Agent with a degree in accounting.</span></span></a>
+</div></section>
 
 <div class="wrap">
-<section class="ch" id="bring" aria-labelledby="h-b"><div class="no" aria-hidden="true">1</div><div class="bd">
+<section class="ch" id="services" aria-labelledby="h-s"><div class="no" aria-hidden="true">1</div><div class="bd">
+ <h2 id="h-s" data-es="En qué podemos ayudarle">What we can help with</h2>
+ <div class="svc">
+  <div class="g"><h3 data-es="Para usted y su familia">For you and your family</h3><dl>
+   <div><dt data-es="Impuestos personales">Personal taxes</dt><dd data-es="Declaraciones para personas y familias: W-2, 1099, dependientes, créditos y deducciones.">Returns for individuals and families: W-2s, 1099s, dependents, credits and deductions.</dd></div>
+   <div><dt data-es="Solicitudes de ITIN">ITIN applications</dt><dd data-es="Formulario W-7, documentos de identidad, dependientes, renovaciones y cambios.">Form W-7, identification documents, dependents, renewals and changes.</dd></div>
+   <div><dt data-es="Cartas y deudas con el IRS">IRS letters and tax debt</dt><dd data-es="Auditorías, impuestos atrasados, multas, planes de pago y ofertas de transacción.">Audits, back taxes, penalties, payment plans and offers in compromise.</dd></div>
+  </dl></div>
+  <div class="g"><h3 data-es="Para su negocio">For your business</h3><dl>
+   <div><dt data-es="Impuestos de negocios">Business taxes</dt><dd data-es="Declaraciones federales, estatales y locales para trabajadores por cuenta propia, LLC, sociedades y corporaciones.">Federal, state and local returns for self-employed people, LLCs, partnerships and corporations.</dd></div>
+   <div><dt data-es="Contabilidad">Bookkeeping</dt><dd data-es="Registros mensuales, conciliaciones de banco y tarjetas, informes, y puesta al día de libros atrasados.">Monthly records, bank and card reconciliations, reports, and cleanup when the books are behind.</dd></div>
+   <div><dt data-es="Nómina">Payroll</dt><dd data-es="Configuración, pagos a empleados y contratistas, y declaraciones de impuestos de nómina.">Setup, employee and contractor payments, and payroll tax filings.</dd></div>
+   <div><dt data-es="Abrir un negocio">Starting a business</dt><dd data-es="Formación de LLC y corporaciones, registro del EIN y ayuda para elegir la estructura.">LLC and corporation formation, EIN registration and help choosing a structure.</dd></div>
+  </dl></div>
+  <div class="g"><h3 data-es="Documentos">Documents</h3><dl>
+   <div><dt data-es="Traducciones y notaría">Translations and notary</dt><dd data-es="Traducciones certificadas, notaría y apostilla.">Certified translations, notary and apostille.</dd></div>
+   <div><dt data-es="Documentos legales y de viaje">Legal and travel papers</dt><dd data-es="Poderes, contratos de alquiler y autorizaciones de viaje.">Powers of attorney, leases and travel authorizations.</dd></div>
+  </dl></div>
+ </div>
+</div></section>
+
+<section class="ch" id="bring" aria-labelledby="h-b"><div class="no" aria-hidden="true">2</div><div class="bd">
  <h2 id="h-b" data-es="Qué traer">What to bring</h2>
  <p class="intro" data-es="Elija todo lo que corresponda. La lista se arma sola. Si algo no se aplica a usted, quítelo de la cuenta. Sus marcas se guardan solo en este dispositivo.">Choose everything that fits. The list builds itself. If an item doesn't apply to you, take it out of the count. Your check marks are saved only on this device.</p>
  <div class="tool">
@@ -170,7 +202,7 @@ footer{background:var(--mid);color:#dfe7ee;padding:34px 0 40px}.legal{font-size:
    <p class="small" data-es="Esta lista es una guía general para prepararse, no un consejo tributario. Es posible que no necesite todo, o que le pidamos algo más.">This list is a general guide for getting ready, not tax advice. You may not need every item, and we may ask for something else.</p>
    <p class="po">T&amp;H Tax Solutions Inc. 9305 37th Avenue, Suite 1C, Jackson Heights, NY 11372. 718-507-0111. <span data-es="Fuente principal: irs.gov. Vista previa de concepto, no es el sitio oficial.">Main source: irs.gov. Concept preview, not the official site.</span></p>
    <div class="row"><button class="btn" type="button" id="print" data-es="Imprimir">Print my list</button><button class="btn line" type="button" id="clear" data-es="Borrar todo">Clear everything</button></div>
-   <details class="src" open><summary data-es="De dónde sale esta lista">Where this list comes from</summary><ol class="small" id="srcs"></ol></details>
+   <details class="src"><summary data-es="De dónde sale esta lista">Where this list comes from</summary><ol class="small" id="srcs"></ol></details>
   </div>
  </div>
  <p class="warn"><strong data-es="No envíe documentos confidenciales por correo electrónico.">Please do not email sensitive documents.</strong> <span data-es="Eso incluye números de Seguro Social o ITIN, datos bancarios, pasaportes y formularios de impuestos. Tráigalos a la oficina o llame para preguntar cómo enviarlos.">That means Social Security or ITIN numbers, bank details, passports and tax forms. Bring them to the office, or call to ask how to send them.</span></p>
@@ -192,25 +224,11 @@ footer{background:var(--mid);color:#dfe7ee;padding:34px 0 40px}.legal{font-size:
  </div>
 </div></section>
 
-<section class="ch" id="services" aria-labelledby="h-s"><div class="no" aria-hidden="true">2</div><div class="bd">
- <h2 id="h-s" data-es="En qué podemos ayudarle">What we can help with</h2>
- <dl class="svc">
-  <div><dt data-es="Impuestos personales">Personal taxes</dt><dd data-es="Declaraciones para personas y familias: W-2, 1099, dependientes, créditos y deducciones.">Returns for individuals and families: W-2s, 1099s, dependents, credits and deductions.</dd></div>
-  <div><dt data-es="Solicitudes de ITIN">ITIN applications</dt><dd data-es="Formulario W-7, documentos de identidad, dependientes, renovaciones y cambios.">Form W-7, identification documents, dependents, renewals and changes.</dd></div>
-  <div><dt data-es="Impuestos de negocios">Business taxes</dt><dd data-es="Declaraciones federales, estatales y locales para trabajadores por cuenta propia, LLC, sociedades y corporaciones.">Federal, state and local returns for self-employed people, LLCs, partnerships and corporations.</dd></div>
-  <div><dt data-es="Cartas y deudas con el IRS">IRS letters and tax debt</dt><dd data-es="Auditorías, impuestos atrasados, multas, planes de pago y ofertas de transacción.">Audits, back taxes, penalties, payment plans and offers in compromise.</dd></div>
-  <div><dt data-es="Contabilidad">Bookkeeping</dt><dd data-es="Registros mensuales, conciliaciones de banco y tarjetas, informes, y puesta al día de libros atrasados.">Monthly records, bank and card reconciliations, reports, and cleanup when the books are behind.</dd></div>
-  <div><dt data-es="Nómina">Payroll</dt><dd data-es="Configuración, pagos a empleados y contratistas, y declaraciones de impuestos de nómina.">Setup, employee and contractor payments, and payroll tax filings.</dd></div>
-  <div><dt data-es="Abrir un negocio">Starting a business</dt><dd data-es="Formación de LLC y corporaciones, registro del EIN y ayuda para elegir la estructura.">LLC and corporation formation, EIN registration and help choosing a structure.</dd></div>
-  <div><dt data-es="Documentos certificados">Certified documents</dt><dd data-es="Traducciones certificadas, notaría, apostilla, poderes, contratos de alquiler y autorizaciones de viaje.">Certified translations, notary, apostille, powers of attorney, leases and travel authorizations.</dd></div>
- </dl>
-</div></section>
-
 <section class="ch" id="people" aria-labelledby="h-p"><div class="no" aria-hidden="true">3</div><div class="bd">
  <h2 id="h-p" data-es="Una madre y una hija, en Jackson Heights">A mother and daughter in Jackson Heights</h2>
  <div class="ppl">
   <article class="lead2"><img src="assets/sharon.jpg" width="440" height="440" loading="lazy" alt="Sharon Gutierrez"><h3>Sharon Gutierrez</h3><p class="role" data-es="Fundadora y contadora">Founder and accountant</p>
-   <p data-es="Sharon es originaria de Ecuador y fundó T&amp;H. Tiene más de 25 años de experiencia en contabilidad, impuestos y nómina. Es preparadora de impuestos certificada y Agente Certificador de Aceptación (CAA) para solicitudes de ITIN.">Sharon is originally from Ecuador and founded T&amp;H. She has over 25 years of experience in accounting, tax preparation and payroll. She is a certified tax preparer and a Certified Acceptance Agent (CAA) for ITIN applications.</p></article>
+   <p data-es="Sharon es originaria de Ecuador y fundó T&amp;H. Tiene más de 25 años de experiencia en contabilidad, impuestos y nómina. Es preparadora de impuestos certificada y Agente Tramitador Certificado (CAA) para solicitudes de ITIN.">Sharon is originally from Ecuador and founded T&amp;H. She has over 25 years of experience in accounting, tax preparation and payroll. She is a certified tax preparer and a Certified Acceptance Agent (CAA) for ITIN applications.</p></article>
   <article class="lead2"><img src="assets/marilyn.jpg" width="440" height="440" loading="lazy" alt="Marilyn Blanco"><h3>Marilyn Blanco</h3><p class="role" data-es="Socia y contadora">Partner and accountant</p>
    <p data-es="Marilyn nació y creció en Jackson Heights y aprendió el oficio junto a su madre. Tiene un título en contabilidad de Liberty University y es Agente Registrada (EA), CAA, contable certificada y traductora certificada.">Marilyn was born and raised in Jackson Heights and learned the work beside her mother. She has a BS in accounting from Liberty University and is an Enrolled Agent, CAA, certified bookkeeper and certified translator.</p></article>
  </div>
@@ -227,7 +245,7 @@ footer{background:var(--mid);color:#dfe7ee;padding:34px 0 40px}.legal{font-size:
    <address><strong>T&amp;H Business Center</strong><br>9305 37th Avenue, Suite 1C<br>Jackson Heights, NY 11372</address>
    <p style="margin:8px 0 20px"><a href="https://www.google.com/maps/search/?api=1&amp;query=9305+37th+Avenue+Suite+1C+Jackson+Heights+NY+11372" data-es="Abrir en el mapa">Open in maps</a></p>
    <p data-es="Llame para confirmar el horario antes de venir. También atendemos a distancia a clientes en los 50 estados.">Call to check hours before you come. We also work remotely with clients in all 50 states.</p></div>
-  <div><h3 data-es="Enlaces útiles">Useful links</h3><ul class="links">
+  <div><img class="offp" loading="lazy" src="assets/office.jpg" width="753" height="1004" alt="An office with glass-walled rooms, filing cabinets, a white chair and a large potted plant" data-esalt="Una oficina con salas de vidrio, archivadores, una silla blanca y una planta grande"><h3 data-es="Enlaces útiles">Useful links</h3><ul class="links">
    <li><a href="https://www.irs.gov/wheres-my-refund" data-es="IRS: ¿Dónde está mi reembolso?">IRS: Where's my refund?</a></li>
    <li><a href="https://www.tax.ny.gov/" data-es="Departamento de Impuestos del Estado de Nueva York">New York State Tax Department</a></li>
    <li><a href="https://www.sba.gov/" data-es="Administración de Pequeños Negocios (SBA)">U.S. Small Business Administration</a></li>
@@ -236,8 +254,8 @@ footer{background:var(--mid);color:#dfe7ee;padding:34px 0 40px}.legal{font-size:
 </div></section>
 </div>
 </main>
-<footer><div class="wrap"><p class="legal" data-es="Vista previa de concepto por Dmitriy, no es el sitio oficial de T&amp;H Tax Solutions Inc. ni está afiliada a la empresa. Las fotos son del sitio web actual del negocio. Los datos se copiaron de sus páginas públicas el 22 de diciembre de 2026. Sin afiliación ni respaldo del IRS.">Concept preview by Dmitriy, not the official site of T&amp;H Tax Solutions Inc. and not affiliated with it. Photos are from the business's current website. Details were copied from its public pages on December 22, 2026. Not affiliated with or endorsed by the IRS.</p></div></footer>
-<nav class="dock" aria-label="Quick actions"><a href="tel:+17185070111" data-es="Llamar">Call</a><a href="mailto:info@thtaxsolutions.com" data-es="Correo">Email</a><a href="#bring" id="dl" data-es="Qué traer">What to bring</a></nav>
+<footer><div class="wrap"><p class="legal" data-es="Vista previa de concepto por Dmitriy, no es el sitio oficial de T&amp;H Tax Solutions Inc. ni está afiliada a la empresa. Las fotos del equipo y la oficina son del sitio web actual del negocio; la foto de Manhattan es de Zoshua Colah en Unsplash. Calificación de Google vista el 25 de diciembre de 2026. Los datos se copiaron de sus páginas públicas el 22 de diciembre de 2026. Sin afiliación ni respaldo del IRS.">Concept preview by Dmitriy, not the official site of T&amp;H Tax Solutions Inc. and not affiliated with it. Team and office photos are from the business's current website; the Manhattan photo is by Zoshua Colah on Unsplash. Google rating read on December 25, 2026. Details were copied from its public pages on December 22, 2026. Not affiliated with or endorsed by the IRS.</p></div></footer>
+<nav class="dock" aria-label="Quick actions"><a href="tel:+17185070111" data-es="Llamar">Call</a><a href="#bring" id="dl" data-es="Qué traer">What to bring</a><a href="#ask" data-es="Pedir una cita">Appointment</a></nav>
 <script>
 (()=>{
 const $=i=>document.getElementById(i),I="https://www.irs.gov/";
@@ -317,8 +335,8 @@ function text(){const t=(a,b)=>L?b:a,o=[t("Hello T&H Tax Solutions,","Hola, T&H 
  o.push("",t("Please tell me what times are open and how to share documents safely.","Por favor díganme qué horarios tienen y cómo entregar mis documentos de forma segura."),"",t("Thank you","Gracias")+($("who").value.trim()?",\n"+$("who").value.trim():""));return o.join("\n")}
 function link(){$("mail").href="mailto:info@thtaxsolutions.com?subject="+encodeURIComponent(subj)+"&body="+encodeURIComponent($("msg").value.replace(/\n/g,"\r\n"))}
 function msg(){const c=text();if(!edited){$("msg").value=base=c;subj=L?"Solicitud de cita":"Appointment request"}$("redo").classList.toggle("show",edited&&c!==base);link()}
-const T=[...document.querySelectorAll("[data-es]")];T.forEach(e=>e._en=e.innerHTML);const im=document.querySelector("[data-esalt]"),alt=im.alt;
-function lang(){document.documentElement.lang=L?"es":"en";T.forEach(e=>e.innerHTML=L?e.dataset.es:e._en);im.alt=L?im.dataset.esalt:alt;
+const T=[...document.querySelectorAll("[data-es]")];T.forEach(e=>e._en=e.innerHTML);const im=[...document.querySelectorAll("[data-esalt]")];im.forEach(e=>e._alt=e.alt);
+function lang(){document.documentElement.lang=L?"es":"en";T.forEach(e=>e.innerHTML=L?e.dataset.es:e._en);im.forEach(e=>e.alt=L?e.dataset.esalt:e._alt);
  document.title=L?"T&H Tax Solutions Inc. | Impuestos, ITIN y contabilidad en Jackson Heights":"T&H Tax Solutions Inc. | Taxes, ITIN and bookkeeping in Jackson Heights";
  document.querySelectorAll("[data-l]").forEach(b=>b.setAttribute("aria-pressed",(b.dataset.l=="es")==!!L));$("said").textContent="";pick();list();srcs();msg()}
 document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{L=b.dataset.l=="es"?1:0;save();lang()});
