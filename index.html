@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap">
 <style>
-:root{--mid:#102A43;--paper:#F8F6EF;--brass:#BA8A37;--brass-l:#E0B565;--brass-d:#7a5414;--blue:#DCE7ED;--rule:#c5ced4;--ink:#1b2b3a;--mar:128px}
+:root{--mid:#102A43;--paper:#F8F6EF;--brass:#BA8A37;--brass-l:#E0B565;--brass-d:#7a5414;--blue:#DCE7ED;--rule:#c5ced4;--ink:#1b2b3a}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}a{color:inherit;text-underline-offset:3px}
@@ -22,7 +22,7 @@ p{margin:0 0 1em;max-width:62ch}
 .notice{font:500 14px/1.4 system-ui,sans-serif;text-align:center;padding:9px 14px;background:#e9e3d2;color:#1b2b3a}
 :focus-visible{outline:3px solid #0b63c4;outline-offset:3px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 22px;border:2px solid var(--mid);background:var(--mid);color:#fff;font:600 17px/1.2 "IBM Plex Sans",sans-serif;text-decoration:none;cursor:pointer;border-radius:2px}
-.btn:hover{background:#1d4468}.btn.line{background:transparent;color:var(--mid)}.btn.line:hover{background:var(--blue)}
+.btn:hover{background:#1d4468}.btn.line{background:transparent;color:var(--mid)}.btn.line:hover{background:#fff}
 .row{display:flex;flex-wrap:wrap;gap:12px}.tl{display:inline-flex;align-items:center;min-height:50px;padding:0 6px;font-weight:600;color:var(--mid);text-decoration-thickness:2px;text-decoration-color:var(--brass)}
 
 header{background:var(--mid);color:#fff}
@@ -36,25 +36,24 @@ header{background:var(--mid);color:#fff}
 header :focus-visible{outline-color:#fff}
 
 .hero{position:relative;background:var(--mid);color:#fff;overflow:hidden}
-.sky{position:absolute;right:0;top:0;width:74%;height:100%;object-fit:cover;object-position:38% 60%;-webkit-mask-image:linear-gradient(90deg,transparent 6%,#000 52%),linear-gradient(transparent,#000 26%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 6%,#000 52%),linear-gradient(transparent,#000 26%);mask-composite:intersect}
-.hero-t{position:relative;padding:clamp(40px,4.2vw,72px) 0 clamp(40px,4.2vw,72px)}
-.hero-t>*{max-width:560px}.hero-t h1{max-width:660px}.hero-t .lead{max-width:470px}
-h1{font-size:clamp(2.5rem,4.7vw,4.3rem);line-height:1.04;letter-spacing:-.028em}.hero h1{color:#fff}
+.sky{position:absolute;right:0;top:0;width:84%;height:100%;object-fit:cover;object-position:38% 60%;-webkit-mask-image:linear-gradient(90deg,transparent 2%,rgba(0,0,0,.3) 30%,#000 56%),linear-gradient(transparent,#000 20%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 2%,rgba(0,0,0,.3) 30%,#000 56%),linear-gradient(transparent,#000 20%);mask-composite:intersect}
+.hero-t{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;min-height:clamp(520px,47vw,760px);padding:clamp(40px,4.2vw,72px) 0}
+.hero-t>*{max-width:560px}.hero-t h1{max-width:720px}.hero-t .lead{max-width:470px}
+h1{font-size:clamp(2.5rem,4.7vw,3.85rem);line-height:1.04;letter-spacing:-.028em}.hero h1{color:#fff}
 .lead{font-size:1.25rem;line-height:1.5;margin:20px 0 14px;color:#e8eef3}
 .btn.gold{background:var(--brass-l);border-color:var(--brass-l);color:var(--mid)}.btn.gold:hover{background:#efcb84}
 .btn.ghost{background:rgba(16,42,67,.72);border-color:#fff}.btn.ghost:hover{background:#1d4468}
 .hero :focus-visible{outline-color:#fff}
-.rate{margin:0 0 20px;font-size:1.1rem}.rate a{display:inline-flex;align-items:baseline;gap:10px;min-height:44px}.rate strong{font:600 2rem/1 "IBM Plex Serif",serif;color:var(--brass-l)}
-.rate i{font-style:normal;flex:none;white-space:nowrap;color:var(--brass-l);letter-spacing:.08em}.creds{background:#fff}
+.rate{margin:0 0 20px;font-size:1.1rem}.rate a{text-decoration:none;display:inline-flex;align-items:baseline;gap:10px;min-height:44px}.rate strong{font:600 2rem/1 "IBM Plex Serif",serif;color:var(--brass-l)}
+.rate span{text-decoration:underline;text-underline-offset:3px}.rate i{font-style:normal;flex:none;white-space:nowrap;color:var(--brass-l);letter-spacing:.08em}.creds{background:#fff}
 .creds .wrap{display:grid;grid-template-columns:1fr 1.25fr 1.1fr;gap:44px;align-items:center;padding:30px 0}
 .creds h2{font-size:1.6rem;line-height:1.2}
 .who{display:grid;grid-template-columns:92px 1fr;gap:18px;align-items:center;text-decoration:none;line-height:1.42}.who img{width:92px;height:92px;object-fit:cover;background:var(--blue)}
 .who b{display:block;font:500 1.25rem/1.3 "IBM Plex Serif",serif;color:var(--mid)}.who:hover b{text-decoration:underline}
 .offp{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 72%;margin:0 0 26px}
 
-.ch{display:grid;grid-template-columns:var(--mar) minmax(0,1fr);border-top:1px solid var(--mid)}
-.ch>.no{font:400 74px/1 "IBM Plex Serif",serif;color:var(--brass);padding-top:52px}
-.ch>.bd{border-left:1px solid var(--brass);padding:60px 0 84px 48px}
+.ch>.bd{padding-block:clamp(60px,7vw,96px)}
+#bring{background:#fff}#ask{background:var(--blue)}#office{background:#fff}
 .intro{margin:16px 0 34px;font-size:1.12rem}
 
 .tool{display:grid;grid-template-columns:330px minmax(0,1fr);gap:44px;align-items:start}
@@ -84,24 +83,23 @@ input[type=checkbox]:checked::after{content:"";width:6px;height:12px;border:soli
 .warn{background:var(--mid);color:#fff;padding:20px 24px;margin:44px 0 0;max-width:none;font-size:1.08rem}
 .warn strong{color:var(--brass-l)}
 
-.ask{display:grid;grid-template-columns:330px minmax(0,1fr);gap:44px;margin-top:44px;align-items:start}
-.ask h3{font-size:1.8rem;margin-bottom:14px}
+.ask{display:grid;grid-template-columns:330px minmax(0,1fr);gap:44px;align-items:start}
 .f{margin-bottom:15px}.f label{display:block;font-weight:600;margin-bottom:5px}
 .f.c label{display:grid;grid-template-columns:24px 1fr;gap:12px;font-weight:400;padding:10px 0;cursor:pointer}
 input[type=text],select,textarea{width:100%;min-height:48px;padding:10px 12px;border:1px solid #6d8296;border-radius:2px;background:#fff;color:var(--ink);font:400 17px/1.5 "IBM Plex Sans",sans-serif}
-textarea{field-sizing:content;min-height:290px;max-height:620px;resize:vertical;margin-bottom:12px}
+textarea{field-sizing:content;min-height:230px;max-height:620px;resize:vertical;margin-bottom:12px}
 .ml{display:block;font-weight:600;margin-bottom:6px}
-.redo{display:none;justify-content:space-between;align-items:center;gap:12px;background:var(--blue);padding:4px 14px;margin:0 0 12px}
+.redo{display:none;justify-content:space-between;align-items:center;gap:12px;background:#fff;padding:4px 14px;margin:0 0 12px}
 .redo.show{display:flex}.redo button{min-height:44px;background:none;border:0;font:600 16px "IBM Plex Sans",sans-serif;text-decoration:underline;color:var(--mid);cursor:pointer}
 .said{min-height:1.5em;font-weight:600;margin:10px 0 0}
 
-.svc{display:grid;grid-template-columns:1fr 1fr 1fr;gap:44px;margin-top:32px}
-.svc h3{border-top:5px solid var(--brass);padding:16px 0 12px;font-size:1.45rem}.svc dl{margin:0}
-.svc dl div{padding:13px 0;border-top:1px solid var(--rule)}.svc dt{font-weight:600;color:var(--mid)}.svc dd{margin:3px 0 0;font-size:16px;line-height:1.48}
+.svc{display:grid;grid-template-columns:1fr 1fr 1fr;gap:60px;margin-top:40px}
+.svc h3{border-top:5px solid var(--brass);padding:20px 0 16px;font-size:1.75rem;line-height:1.2}.svc dl{margin:0}
+.svc dl div{padding:20px 0;border-top:1px solid var(--rule)}.svc dt{font-weight:600;font-size:1.1rem;color:var(--mid)}.svc dd{margin:3px 0 0;font-size:16px;line-height:1.48}
 
 .ppl{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:36px}
-.ppl img{filter:contrast(1.05);background:var(--blue)}
-.lead2 img{width:100%;max-width:300px;aspect-ratio:1;object-fit:cover;margin-bottom:20px}
+.ppl img,.also img,.who img{filter:grayscale(1) contrast(1.05);background:var(--blue)}
+.lead2 img{width:100%;max-width:230px;aspect-ratio:1;object-fit:cover;margin-bottom:20px}
 .role{font-weight:600;color:var(--brass-d);margin:4px 0 12px}
 .also{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:40px;padding-top:28px;border-top:1px solid var(--rule)}
 .also div{display:grid;grid-template-columns:110px 1fr;gap:20px;align-items:center}.also p{margin:4px 0 0}
@@ -113,13 +111,13 @@ address{font-style:normal}
 .links{list-style:none;margin:10px 0 0;padding:0;border-top:1px solid var(--mid)}.links a{display:block;padding:13px 0;border-bottom:1px solid var(--rule)}
 footer{background:var(--mid);color:#dfe7ee;padding:34px 0 40px}.legal{font-size:15px;max-width:92ch;margin:0}
 .dock{display:none}.po{display:none}
-@media(max-width:1060px){.creds .wrap{grid-template-columns:1fr 1fr}.creds h2{grid-column:1/-1}:root{--mar:84px}.ch>.no{font-size:52px}.ch>.bd{padding-left:32px}.tool,.ask{grid-template-columns:1fr}.svc{gap:26px}.top{flex-wrap:wrap;row-gap:0}.brand,.lang{margin-top:14px}.top nav{order:3;width:100%;margin:6px -12px 4px}}
+@media(max-width:1060px){.hero-t .lead{max-width:400px}.sky{-webkit-mask-image:linear-gradient(90deg,transparent 12%,rgba(0,0,0,.22) 42%,#000 70%),linear-gradient(transparent,#000 20%);mask-image:linear-gradient(90deg,transparent 12%,rgba(0,0,0,.22) 42%,#000 70%),linear-gradient(transparent,#000 20%)}.creds .wrap{grid-template-columns:1fr 1fr}.creds h2{grid-column:1/-1}#ask .ask,.tool{grid-template-columns:1fr}.svc{gap:32px}.top{flex-wrap:wrap;row-gap:0}.brand,.lang{margin-top:14px}.top nav{order:3;width:100%;margin:6px -12px 4px}}
 @media(max-width:760px){
  .wrap{width:calc(100% - 36px)}.top{min-height:70px;gap:12px}.brand{display:block;gap:0}.brand b{font-size:26px;display:block}.brand span{font-size:14px;line-height:1.3;display:block}
- .sky{position:static;width:100%;height:190px;object-position:40% 66%;-webkit-mask-image:linear-gradient(transparent,#000 18%,#000 66%,transparent);mask-image:linear-gradient(transparent,#000 18%,#000 66%,transparent)}.hero-t{padding:6px 0 30px}.hero h1{font-size:2.35rem}
+ .sky{position:static;width:100%;height:250px;object-position:42% 60%;-webkit-mask-image:linear-gradient(transparent,#000 16%,#000 42%,transparent 84%);mask-image:linear-gradient(transparent,#000 16%,#000 42%,transparent 84%)}.hero-t{min-height:0;margin-top:-62px;padding:0 0 30px}.notice{padding:6px 12px;font-size:13.5px}.hero h1{font-size:2.35rem}
  .lead{margin:14px 0 8px;font-size:1.12rem}.rate{margin:0 0 14px}
  .creds .wrap{grid-template-columns:1fr;gap:20px;padding:28px 0}
- .ch{display:block}.ch>.no{padding:34px 0 0;font-size:46px}.ch>.bd{border-left:0;padding:10px 0 54px}
+ .ch>.bd{padding-block:52px}
  .tool,.ask{gap:30px}.sheet{padding:22px 18px 24px;margin-inline:-6px}
  .svc{grid-template-columns:1fr;gap:30px}.ppl,.also,.where{grid-template-columns:1fr;gap:34px}.also{gap:20px}
  .lead2 img{max-width:210px}
@@ -137,8 +135,8 @@ footer{background:var(--mid);color:#dfe7ee;padding:34px 0 40px}.legal{font-size:
 @media print{
  @page{margin:16mm}
  body{background:#fff;padding:0;font-size:11.5pt;color:#000}
- .notice,header,.hero,.creds,.no,.pick,.intro,.bd>h2,.sheet .row,.warn,.ask,.dock,.ch:not(#bring),footer,.src,.na,li.skip{display:none!important}
- .wrap{width:100%}.ch,.tool{display:block;border:0}.ch>.bd{border:0;padding:0}.sheet{border:0;box-shadow:none;padding:0;margin:0}
+ .notice,header,.hero,.creds,.pick,.intro,.bd>h2,.sheet .row,.warn,.dock,.ch:not(#bring),footer,.src,.na,li.skip{display:none!important}
+ .wrap{width:100%}.ch,.tool{display:block;border:0}.ch>.bd{padding:0}.sheet{border:0;box-shadow:none;padding:0;margin:0}
  .grp li{break-inside:avoid}.grp h4{break-after:avoid}.grp label{padding:5pt 0}.grp sup{display:none}
  input[type=checkbox]{border:1.2pt solid #000;width:13pt;height:13pt;print-color-adjust:exact;-webkit-print-color-adjust:exact}
  input[type=checkbox]:checked{background:#fff}input[type=checkbox]:checked::after{border-color:#000;height:9pt;width:4pt}
@@ -147,7 +145,7 @@ footer{background:var(--mid);color:#dfe7ee;padding:34px 0 40px}.legal{font-size:
 </style>
 </head>
 <body id="top">
-<div class="notice"><span data-es="Vista previa de concepto por Dmitriy, no es el sitio oficial de T&amp;H Tax Solutions Inc. Su sitio actual:">Concept preview by Dmitriy, not the official site of T&amp;H Tax Solutions Inc. Their current site:</span> <a href="https://www.thtaxsolutions.com/" rel="nofollow">thtaxsolutions.com</a></div>
+<div class="notice"><span data-es="Vista previa de concepto por Dmitriy, no es el sitio oficial. Sitio actual:">Concept preview by Dmitriy, not the official site. Current site:</span> <a href="https://www.thtaxsolutions.com/" rel="nofollow">thtaxsolutions.com</a></div>
 <header><div class="wrap top">
  <a class="brand" href="#top" aria-label="T&amp;H Tax Solutions"><b>T&amp;H</b><span>Tax Solutions</span></a>
  <nav aria-label="Main"><a href="#services" data-es="Servicios">Services</a><a href="#bring" data-es="Qué traer">What to bring</a><a href="#people" data-es="Equipo">People</a><a href="#office" data-es="Contacto">Contact</a></nav>
@@ -169,8 +167,7 @@ footer{background:var(--mid);color:#dfe7ee;padding:34px 0 40px}.legal{font-size:
  <a class="who" href="#people"><img src="assets/marilyn.jpg" width="440" height="440" alt=""><span><b>Marilyn Blanco</b><span data-es="Socia. Agente Registrada (EA), con título en contabilidad.">Partner. Enrolled Agent with a degree in accounting.</span></span></a>
 </div></section>
 
-<div class="wrap">
-<section class="ch" id="services" aria-labelledby="h-s"><div class="no" aria-hidden="true">1</div><div class="bd">
+<section class="ch" id="services" aria-labelledby="h-s"><div class="bd wrap">
  <h2 id="h-s" data-es="En qué podemos ayudarle">What we can help with</h2>
  <div class="svc">
   <div class="g"><h3 data-es="Para usted y su familia">For you and your family</h3><dl>
@@ -191,7 +188,7 @@ footer{background:var(--mid);color:#dfe7ee;padding:34px 0 40px}.legal{font-size:
  </div>
 </div></section>
 
-<section class="ch" id="bring" aria-labelledby="h-b"><div class="no" aria-hidden="true">2</div><div class="bd">
+<section class="ch" id="bring" aria-labelledby="h-b"><div class="bd wrap">
  <h2 id="h-b" data-es="Qué traer">What to bring</h2>
  <p class="intro" data-es="Elija todo lo que corresponda. La lista se arma sola. Si algo no se aplica a usted, quítelo de la cuenta. Sus marcas se guardan solo en este dispositivo.">Choose everything that fits. The list builds itself. If an item doesn't apply to you, take it out of the count. Your check marks are saved only on this device.</p>
  <div class="tool">
@@ -206,8 +203,13 @@ footer{background:var(--mid);color:#dfe7ee;padding:34px 0 40px}.legal{font-size:
   </div>
  </div>
  <p class="warn"><strong data-es="No envíe documentos confidenciales por correo electrónico.">Please do not email sensitive documents.</strong> <span data-es="Eso incluye números de Seguro Social o ITIN, datos bancarios, pasaportes y formularios de impuestos. Tráigalos a la oficina o llame para preguntar cómo enviarlos.">That means Social Security or ITIN numbers, bank details, passports and tax forms. Bring them to the office, or call to ask how to send them.</span></p>
- <div class="ask" id="ask">
-  <div><h3 data-es="Pida una cita">Ask for an appointment</h3>
+</div></section>
+
+<section class="ch" id="ask" aria-labelledby="h-a"><div class="bd wrap">
+ <h2 id="h-a" data-es="Pida una cita">Ask for an appointment</h2>
+ <p class="intro" data-es="No necesita terminar la lista. Díganos cómo y cuándo le conviene reunirse.">You don't need to finish the checklist first. Tell us how and when you'd like to meet.</p>
+ <div class="ask">
+  <div>
    <div class="f"><label for="who" data-es="Su nombre">Your name</label><input type="text" id="who" autocomplete="name"></div>
    <div class="f"><label for="how" data-es="Cómo prefiere reunirse">How you want to meet</label><select id="how"><option value="o" data-es="En la oficina">At the office</option><option value="r" data-es="A distancia">Remotely</option></select></div>
    <div class="f"><label for="when" data-es="Días y horas que le convienen">Days and times that suit you</label><input type="text" id="when"></div>
@@ -224,7 +226,7 @@ footer{background:var(--mid);color:#dfe7ee;padding:34px 0 40px}.legal{font-size:
  </div>
 </div></section>
 
-<section class="ch" id="people" aria-labelledby="h-p"><div class="no" aria-hidden="true">3</div><div class="bd">
+<section class="ch" id="people" aria-labelledby="h-p"><div class="bd wrap">
  <h2 id="h-p" data-es="Una madre y una hija, en Jackson Heights">A mother and daughter in Jackson Heights</h2>
  <div class="ppl">
   <article class="lead2"><img src="assets/sharon.jpg" width="440" height="440" loading="lazy" alt="Sharon Gutierrez"><h3>Sharon Gutierrez</h3><p class="role" data-es="Fundadora y contadora">Founder and accountant</p>
@@ -238,7 +240,7 @@ footer{background:var(--mid);color:#dfe7ee;padding:34px 0 40px}.legal{font-size:
  </div>
 </div></section>
 
-<section class="ch" id="office" aria-labelledby="h-o"><div class="no" aria-hidden="true">4</div><div class="bd">
+<section class="ch" id="office" aria-labelledby="h-o"><div class="bd wrap">
  <h2 id="h-o" data-es="Venga, llame o escriba">Visit, call or write</h2>
  <div class="where">
   <div><p class="big"><a href="tel:+17185070111">718-507-0111</a><br><a href="mailto:info@thtaxsolutions.com">info@thtaxsolutions.com</a></p>
@@ -252,7 +254,6 @@ footer{background:var(--mid);color:#dfe7ee;padding:34px 0 40px}.legal{font-size:
    <li><a href="https://www.qchnyc.org/programs/adult-family-services/immigrant-services" data-es="Queens Community House: servicios para inmigrantes">Queens Community House: immigrant services</a></li></ul></div>
  </div>
 </div></section>
-</div>
 </main>
 <footer><div class="wrap"><p class="legal" data-es="Vista previa de concepto por Dmitriy, no es el sitio oficial de T&amp;H Tax Solutions Inc. ni está afiliada a la empresa. Las fotos del equipo y la oficina son del sitio web actual del negocio; la foto de Manhattan es de Zoshua Colah en Unsplash. Calificación de Google vista el 25 de diciembre de 2026. Los datos se copiaron de sus páginas públicas el 22 de diciembre de 2026. Sin afiliación ni respaldo del IRS.">Concept preview by Dmitriy, not the official site of T&amp;H Tax Solutions Inc. and not affiliated with it. Team and office photos are from the business's current website; the Manhattan photo is by Zoshua Colah on Unsplash. Google rating read on December 25, 2026. Details were copied from its public pages on December 22, 2026. Not affiliated with or endorsed by the IRS.</p></div></footer>
 <nav class="dock" aria-label="Quick actions"><a href="tel:+17185070111" data-es="Llamar">Call</a><a href="#bring" id="dl" data-es="Qué traer">What to bring</a><a href="#ask" data-es="Pedir una cita">Appointment</a></nav>

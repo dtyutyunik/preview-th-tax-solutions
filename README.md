@@ -9,6 +9,8 @@ One HTML file, no build step. The page has a preview banner, a noindex, nofollow
 ## Why it looks this way (reworked December 25, 2026)
 Their site feels established and big-city: a Manhattan skyline at night, navy and gold, and a 5.0 Google rating. The first version of this page lost that. This one keeps the skyline, colors, rating and credentials on the first screens, puts services next and the checklist after them, and makes every button lead somewhere useful in both languages.
 
+After GPT's review the same day: a taller first screen with a larger skyline, no numbered side column, full-width section colors, a separate appointment section, and closer matching crops of the staff photos (cropped only, not retouched).
+
 ## Real facts used
 - Google rating: 5.0 from 52 reviews, read on Google December 25, 2026. It will go out of date.
 - Services, from their services, tax, business and document pages
